@@ -37,7 +37,7 @@ const projects = [
     contribution:
       'Designed and developed the website using React, with responsive layouts and subtle animations.',
     technologies: ['React', 'Vite', 'CSS', 'Framer Motion'],
-    github: 'https://github.com/jiyaaggarwal0607',
+    github: 'https://github.com/jiyaaggarwal0607/portfolio',
     type: 'ONGOING PROJECT',
   },
 ];
