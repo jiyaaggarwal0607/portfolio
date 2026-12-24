@@ -1,15 +1,19 @@
+
 import './Footer.css';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import {
+  faGithub,
+  faLinkedin,
+} from '@fortawesome/free-brands-svg-icons';
 
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-main container">
 
-        
         <div className="footer-details">
 
           <div className="footer-brand">
-           
             <p>
               A LITTLE BIT OF CREATIVITY,
               <br />
@@ -17,7 +21,7 @@ function Footer() {
               <br />
               AND
               <br />
-              A LOT OF CURIOUSITY.
+              A LOT OF CURIOSITY.
             </p>
           </div>
 
@@ -37,17 +41,19 @@ function Footer() {
             <a
               href="https://github.com/jiyaaggarwal0607"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
-              GitHub 
+              <FontAwesomeIcon icon={faGithub} />
+              GitHub
             </a>
 
             <a
               href="https://www.linkedin.com/in/jiya-aggarwal-83450037a/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
-              LinkedIn 
+              <FontAwesomeIcon icon={faLinkedin} />
+              LinkedIn
             </a>
           </div>
 

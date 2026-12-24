@@ -20,7 +20,7 @@ const skillGroups = [
   {
     number: '02',
     label: 'BUILD',
-    title: 'Development',
+    title: 'Web Development',
     description: 'Building interfaces and digital experiences.',
     skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Vite'],
     icon: PanelsTopLeft,

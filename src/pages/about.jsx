@@ -1,7 +1,13 @@
 
 import './About.css';
 import { motion } from 'framer-motion';
-import { Code2, Globe, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import {
+  faGithub,
+  faLinkedin,
+} from '@fortawesome/free-brands-svg-icons';
+
 import jiyaPhoto from '../assets/jiya.jpg';
 
 const containerVariants = {
@@ -100,38 +106,46 @@ function About() {
             push me to grow.
           </motion.p>
 
+          {/* SOCIAL LINKS */}
+
           <motion.div
             className="about-socials"
             variants={itemVariants}
           >
+
             <a
               href="https://github.com/jiyaaggarwal0607"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="GitHub"
+              title="GitHub"
             >
-              <Code2 />
+              <FontAwesomeIcon icon={faGithub} />
             </a>
 
             <a
               href="https://www.linkedin.com/in/jiya-aggarwal-83450037a/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
+              title="LinkedIn"
             >
-              <Globe />
+              <FontAwesomeIcon icon={faLinkedin} />
             </a>
 
             <a
               href="mailto:jiyaaggarwal0607@gmail.com"
               aria-label="Email"
+              title="Email"
             >
               <Mail />
             </a>
+
           </motion.div>
 
         </motion.div>
       </motion.div>
+
     </section>
   );
 }

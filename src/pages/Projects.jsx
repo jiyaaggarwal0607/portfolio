@@ -1,11 +1,18 @@
+
 import './Projects.css';
 import { motion } from 'framer-motion';
-import { Code2 } from 'lucide-react';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faGithub } from '@fortawesome/free-brands-svg-icons';
+
+import chapterlyImg from '../assets/chapterly.png';
+import safevoiceImg from '../assets/safevoice.png';
+import portfolioImg from '../assets/portfolio.png';
 
 const projects = [
   {
     number: '01',
     name: 'Chapterly',
+    image: chapterlyImg,
     category: 'WEB DEVELOPMENT',
     description:
       'A book discovery platform designed to make exploring and discovering books a more engaging experience.',
@@ -19,6 +26,7 @@ const projects = [
   {
     number: '02',
     name: 'SafeVoice',
+    image: safevoiceImg,
     category: 'HACKATHON PROJECT · INNOV8',
     description:
       'A supportive platform designed to help individuals document and organise their experiences through voice and text.',
@@ -31,6 +39,7 @@ const projects = [
   {
     number: '03',
     name: 'Personal Portfolio',
+    image: portfolioImg,
     category: 'PERSONAL PROJECT',
     description:
       'A personal website showcasing my journey, technical interests, projects and experience as a CSE student.',
@@ -38,7 +47,7 @@ const projects = [
       'Designed and developed the website using React, with responsive layouts and subtle animations.',
     technologies: ['React', 'Vite', 'CSS', 'Framer Motion'],
     github: 'https://github.com/jiyaaggarwal0607/portfolio',
-    type: 'ONGOING PROJECT',
+    type: 'PORTFOLIO WEBSITE',
   },
 ];
 
@@ -77,7 +86,15 @@ function Projects() {
             transition={{ duration: 0.65, delay: index * 0.12 }}
           >
 
+            {/* PROJECT IMAGE */}
             <div className="project-visual">
+
+              <img
+                src={project.image}
+                alt={`${project.name} project preview`}
+                className="project-cover"
+                loading="lazy"
+              />
 
               <span className="project-visual-number">
                 / {project.number}
@@ -87,16 +104,9 @@ function Projects() {
                 {project.type}
               </span>
 
-              <div className="project-orbit orbit-one" />
-              <div className="project-orbit orbit-two" />
-
-              <div className="project-visual-content">
-                <span>{project.category}</span>
-                <h2>{project.name}</h2>
-              </div>
-
             </div>
 
+            {/* PROJECT INFORMATION */}
             <div className="project-details">
 
               <div className="project-heading">
@@ -122,32 +132,35 @@ function Projects() {
                 <p>{project.contribution}</p>
               </div>
 
+              {/* TECHNOLOGIES */}
               <div className="technology-list">
                 {project.technologies.map((tech) => (
                   <span key={tech}>{tech}</span>
                 ))}
               </div>
 
+              {/* PROJECT LINKS */}
               <div className="project-links">
 
                 <a
                   href={project.github}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="project-github"
+                  aria-label={`View ${project.name} on GitHub`}
                 >
-                  <Code2 size={17} />
-                  GitHub 
+                  <FontAwesomeIcon icon={faGithub} />
+                  GitHub
                 </a>
 
                 {project.liveDemo && (
                   <a
                     href={project.liveDemo}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="project-github live-demo"
                   >
-                    Live Demo 
+                    Live Demo
                   </a>
                 )}
 

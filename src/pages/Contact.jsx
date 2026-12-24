@@ -1,7 +1,12 @@
 
 import './Contact.css';
 import { motion } from 'framer-motion';
-import { Mail, Globe, Code2, Sparkles } from 'lucide-react';
+import { Mail, Sparkles } from 'lucide-react';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import {
+  faGithub,
+  faLinkedin,
+} from '@fortawesome/free-brands-svg-icons';
 
 const ease = [0.22, 1, 0.36, 1];
 
@@ -75,6 +80,7 @@ function Contact() {
             >
               <Sparkles size={18} />
             </motion.div>
+
             <p>
               Open to new ideas, interesting conversations
               and opportunities to create something meaningful.
@@ -89,7 +95,7 @@ function Contact() {
           transition={{ duration: 0.85, ease, delay: 0.3 }}
         >
           <div className="contact-panel-heading">
-            <span> GET IN TOUCH</span>
+            <span>GET IN TOUCH</span>
             <span className="contact-panel-line"></span>
           </div>
 
@@ -114,11 +120,11 @@ function Contact() {
             <span className="contact-link-icon">
               <Mail size={20} />
             </span>
+
             <span className="contact-link-text">
               <small>DROP ME AN EMAIL</small>
               <strong>Say Hello</strong>
             </span>
-            
           </motion.a>
 
           <div className="contact-divider"></div>
@@ -139,31 +145,31 @@ function Contact() {
             <motion.a
               href="https://github.com/jiyaaggarwal0607"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile"
               variants={{
                 hidden: { opacity: 0, y: 15 },
                 visible: { opacity: 1, y: 0 }
               }}
               whileHover={{ y: -4 }}
             >
-              <Code2 size={19} />
+              <FontAwesomeIcon icon={faGithub} />
               GitHub
-             
             </motion.a>
 
             <motion.a
               href="https://www.linkedin.com/in/jiya-aggarwal-83450037a/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
               variants={{
                 hidden: { opacity: 0, y: 15 },
                 visible: { opacity: 1, y: 0 }
               }}
               whileHover={{ y: -4 }}
             >
-              <Globe size={19} />
+              <FontAwesomeIcon icon={faLinkedin} />
               LinkedIn
-              
             </motion.a>
           </motion.div>
         </motion.div>

@@ -1,6 +1,11 @@
 
 import './Home.css';
 import { motion } from 'framer-motion';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import {
+  faGithub,
+  faLinkedin,
+} from '@fortawesome/free-brands-svg-icons';
 
 const containerVariants = {
   hidden: {},
@@ -23,12 +28,14 @@ const itemVariants = {
 function Home() {
   return (
     <section className="hero container">
+
       <motion.div
         className="hero-content"
         variants={containerVariants}
         initial="hidden"
         animate="visible"
       >
+
         <motion.p className="hero-intro" variants={itemVariants}>
           HELLO, I'M
         </motion.p>
@@ -39,9 +46,9 @@ function Home() {
         </motion.h1>
 
         <motion.h2 variants={itemVariants}>
-          Computer Engineering Student
+         Building with Code.
           <br />
-          & Aspiring <span className="accent-text">Developer.</span>
+          Exploring the <span className="accent-text">World of AI.</span>
         </motion.h2>
 
         <motion.p className="hero-description" variants={itemVariants}>
@@ -52,28 +59,51 @@ function Home() {
 
         <motion.div className="hero-buttons" variants={itemVariants}>
           <a href="#projects" className="primary-btn">
-            Explore My Work 
+            Explore My Work
           </a>
+
           <a href="#contact" className="secondary-btn">
             Let's Connect
           </a>
         </motion.div>
 
+        {/* SOCIAL LINKS */}
+
         <motion.div className="hero-socials" variants={itemVariants}>
+
           <span>AROUND THE WEB</span>
-          <a href="https://github.com/jiyaaggarwal0607" target="_blank" rel="noreferrer">
-            GitHub 
+
+          <a
+            href="https://github.com/jiyaaggarwal0607"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my GitHub profile"
+            title="GitHub"
+          >
+            <FontAwesomeIcon icon={faGithub} />
+            <span>GitHub</span>
           </a>
-          <a href="https://www.linkedin.com/in/jiya-aggarwal-83450037a/" target="_blank" rel="noreferrer">
-            LinkedIn 
+
+          <a
+            href="https://www.linkedin.com/in/jiya-aggarwal-83450037a/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my LinkedIn profile"
+            title="LinkedIn"
+          >
+            <FontAwesomeIcon icon={faLinkedin} />
+            <span>LinkedIn</span>
           </a>
+
         </motion.div>
+
       </motion.div>
 
       <motion.div className="hero-decoration" variants={itemVariants}>
         <span className="decoration-line"></span>
         <span>SCROLL TO EXPLORE</span>
       </motion.div>
+
     </section>
   );
 }
