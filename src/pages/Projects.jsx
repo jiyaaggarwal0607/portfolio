@@ -5,8 +5,9 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
 
 import chapterlyImg from '../assets/chapterly.png';
-import safevoiceImg from '../assets/safevoice.png';
 import portfolioImg from '../assets/portfolio.png';
+import spamcheckImg from '../assets/spamcheck.png';
+import safevoiceImg from '../assets/safevoice.png';
 
 const projects = [
   {
@@ -25,19 +26,6 @@ const projects = [
   },
   {
     number: '02',
-    name: 'SafeVoice',
-    image: safevoiceImg,
-    category: 'HACKATHON PROJECT · INNOV8',
-    description:
-      'A supportive platform designed to help individuals document and organise their experiences through voice and text.',
-    contribution:
-      'Explored a user-centred solution with features for timeline organisation, evidence management and structured reports.',
-    technologies: ['HTML', 'CSS', 'JavaScript'],
-    github: 'https://github.com/jiyaaggarwal0607/innov8.git',
-    type: 'FIRST HACKATHON',
-  },
-  {
-    number: '03',
     name: 'Personal Portfolio',
     image: portfolioImg,
     category: 'PERSONAL PROJECT',
@@ -49,6 +37,39 @@ const projects = [
     github: 'https://github.com/jiyaaggarwal0607/portfolio',
     type: 'PORTFOLIO WEBSITE',
   },
+  {
+    number: '03',
+    name: 'SpamCheck',
+    image: spamcheckImg,
+    category: 'MACHINE LEARNING',
+    description:
+      'An SMS spam detection application that classifies messages as spam or legitimate using natural language processing and machine learning.',
+    contribution:
+      'Built an end-to-end ML workflow involving text preprocessing, TF-IDF feature extraction, model training and a Streamlit web application.',
+    technologies: [
+      'Python',
+      'Scikit-learn',
+      'TF-IDF',
+      'Naive Bayes',
+      'Streamlit',
+    ],
+    github: 'https://github.com/jiyaaggarwal0607/sms-spam-detector',
+    liveDemo: 'https://sms-spam-detector-0.streamlit.app/',
+    type: 'ML PROJECT',
+  },
+  {
+  number: '04',
+  name: 'SafeVoice',
+  image: safevoiceImg,
+  category: 'HACKATHON PROJECT · INNOV8',
+  description:
+    'A supportive platform designed to help individuals document and organise their experiences through voice and text.',
+  contribution:
+    'Explored a user-centred solution with features for timeline organisation, evidence management and structured reports.',
+  technologies: ['HTML', 'CSS', 'JavaScript'],
+  github: 'https://github.com/jiyaaggarwal0607/innov8.git',
+  type: 'FIRST HACKATHON',
+},
 ];
 
 function Projects() {
@@ -86,7 +107,6 @@ function Projects() {
             transition={{ duration: 0.65, delay: index * 0.12 }}
           >
 
-            {/* PROJECT IMAGE */}
             <div className="project-visual">
 
               <img
@@ -106,7 +126,6 @@ function Projects() {
 
             </div>
 
-            {/* PROJECT INFORMATION */}
             <div className="project-details">
 
               <div className="project-heading">
@@ -132,14 +151,12 @@ function Projects() {
                 <p>{project.contribution}</p>
               </div>
 
-              {/* TECHNOLOGIES */}
               <div className="technology-list">
                 {project.technologies.map((tech) => (
                   <span key={tech}>{tech}</span>
                 ))}
               </div>
 
-              {/* PROJECT LINKS */}
               <div className="project-links">
 
                 <a
